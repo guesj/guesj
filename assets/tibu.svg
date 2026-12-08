@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="420" viewBox="0 0 400 420">
+  <rect width="400" height="420" fill="none"/>
+  <!-- fin -->
+  <path d="M200 18 L225 70 L175 70 Z" fill="#8fa8c8"/>
+  <!-- body/head -->
+  <ellipse cx="200" cy="150" rx="130" ry="120" fill="#a8bdd6"/>
+  <ellipse cx="200" cy="190" rx="105" ry="75" fill="#ffffff"/>
+  <!-- eyes -->
+  <circle cx="145" cy="130" r="22" fill="#000000"/>
+  <circle cx="152" cy="123" r="7" fill="#ffffff"/>
+  <circle cx="255" cy="130" r="22" fill="#000000"/>
+  <circle cx="262" cy="123" r="7" fill="#ffffff"/>
+  <!-- smile -->
+  <path d="M130 200 Q200 260 270 200 Q200 225 130 200 Z" fill="#7a2e3a"/>
+  <g fill="#ffffff">
+    <path d="M150 205 L160 205 L155 218 Z"/><path d="M175 210 L185 210 L180 223 Z"/><path d="M200 212 L210 212 L205 225 Z"/><path d="M225 210 L235 210 L230 223 Z"/><path d="M250 205 L260 205 L255 218 Z"/>
+  </g>
+  <!-- shirt -->
+  <path d="M110 270 L290 270 L300 380 Q200 400 100 380 Z" fill="#111111"/>
+  <text x="200" y="335" text-anchor="middle" font-family="monospace" font-size="42" font-weight="bold" fill="#ffffff">node</text>
+  <text x="200" y="365" text-anchor="middle" font-family="monospace" font-size="20" fill="#4db8ff">python · fastapi</text>
+  <!-- arms -->
+  <ellipse cx="75" cy="300" rx="18" ry="45" fill="#a8bdd6" transform="rotate(20 75 300)"/>
+  <ellipse cx="325" cy="300" rx="18" ry="45" fill="#a8bdd6" transform="rotate(-20 325 300)"/>
+  <text x="200" y="412" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#00f0ff">TIBU · SHIP IT</text>
+</svg>
