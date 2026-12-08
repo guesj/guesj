@@ -1,5 +1,7 @@
 <div align="center">
 
+![Agents at work](assets/banner.svg)
+
 # Hi 👋, I'm Said Jair Guerra Escudero
 
 ### Senior Backend & AI Engineer · Veracruz, México
@@ -16,6 +18,8 @@
 ---
 
 ## 🚀 About Me
+
+<img align="right" width="220" src="assets/astronaut.svg" alt="Agent in orbit" />
 
 Senior Software Engineer with **10+ years** building mission-critical backend, fintech and industrial systems — now specialized in **multi-agent AI orchestration** and **real-time data architectures**.
 
