@@ -12,6 +12,10 @@
 
 *Meet **Tibu** 🦈 — my agentic copilot. He reviews the diff, runs the tests, and ships it.*
 
+<img width="420" src="assets/tibu-navideno.webp" alt="Tibu navideño" />
+
+*🎄 Tibu, Christmas edition — hot chocolate, deep techno vinyls and the Veracruz malecón.*
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-guesj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/guesj)
 [![GitHub](https://img.shields.io/badge/GitHub-guesj-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/guesj)
 [![Email](https://img.shields.io/badge/Email-said.jair@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:said.jair@gmail.com)
